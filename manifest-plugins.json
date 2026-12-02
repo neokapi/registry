@@ -334,6 +334,47 @@
               "cert_oidc_issuer": "https://token.actions.githubusercontent.com"
             }
           }
+        },
+        "1.5.0-rc1": {
+          "released": "2026-12-02",
+          "channel": "beta",
+          "platforms": {
+            "darwin/arm64": {
+              "url": "https://github.com/neokapi/neokapi/releases/download/bowrain-v1.5.0-rc1/kapi-bowrain_1.5.0-rc1_darwin_arm64.tar.gz",
+              "sha256": "b5887359c433669cd9ea85991bc47d2ae55aba4e1933a46edbdbae4b64846ce4",
+              "signature": "https://github.com/neokapi/neokapi/releases/download/bowrain-v1.5.0-rc1/kapi-bowrain_1.5.0-rc1_darwin_arm64.tar.gz.sigstore.json",
+              "cert_identity": "https://github.com/neokapi/neokapi/.github/workflows/release-bowrain.yml@refs/tags/bowrain-v1.5.0-rc1",
+              "cert_oidc_issuer": "https://token.actions.githubusercontent.com"
+            },
+            "linux/amd64": {
+              "url": "https://github.com/neokapi/neokapi/releases/download/bowrain-v1.5.0-rc1/kapi-bowrain_1.5.0-rc1_linux_amd64.tar.gz",
+              "sha256": "b3e3bca6a3995445a54d0392ce6545d741cd5aab605958961e879c8dbbca8a7a",
+              "signature": "https://github.com/neokapi/neokapi/releases/download/bowrain-v1.5.0-rc1/kapi-bowrain_1.5.0-rc1_linux_amd64.tar.gz.sigstore.json",
+              "cert_identity": "https://github.com/neokapi/neokapi/.github/workflows/release-bowrain.yml@refs/tags/bowrain-v1.5.0-rc1",
+              "cert_oidc_issuer": "https://token.actions.githubusercontent.com"
+            },
+            "linux/arm64": {
+              "url": "https://github.com/neokapi/neokapi/releases/download/bowrain-v1.5.0-rc1/kapi-bowrain_1.5.0-rc1_linux_arm64.tar.gz",
+              "sha256": "60291abf26c78cf1e8979d911d0940204bd19db25909df142b4bcfdb43c78b81",
+              "signature": "https://github.com/neokapi/neokapi/releases/download/bowrain-v1.5.0-rc1/kapi-bowrain_1.5.0-rc1_linux_arm64.tar.gz.sigstore.json",
+              "cert_identity": "https://github.com/neokapi/neokapi/.github/workflows/release-bowrain.yml@refs/tags/bowrain-v1.5.0-rc1",
+              "cert_oidc_issuer": "https://token.actions.githubusercontent.com"
+            },
+            "windows/amd64": {
+              "url": "https://github.com/neokapi/neokapi/releases/download/bowrain-v1.5.0-rc1/kapi-bowrain_1.5.0-rc1_windows_amd64.zip",
+              "sha256": "a9834d2fb6642505c21f20c19b724db1386543a9f863a47dacf930b66fe99852",
+              "signature": "https://github.com/neokapi/neokapi/releases/download/bowrain-v1.5.0-rc1/kapi-bowrain_1.5.0-rc1_windows_amd64.zip.sigstore.json",
+              "cert_identity": "https://github.com/neokapi/neokapi/.github/workflows/release-bowrain.yml@refs/tags/bowrain-v1.5.0-rc1",
+              "cert_oidc_issuer": "https://token.actions.githubusercontent.com"
+            },
+            "windows/arm64": {
+              "url": "https://github.com/neokapi/neokapi/releases/download/bowrain-v1.5.0-rc1/kapi-bowrain_1.5.0-rc1_windows_arm64.zip",
+              "sha256": "36a13b745b0069357cb7c05905ef844f11106cda091d2528c97377e9a37fc99c",
+              "signature": "https://github.com/neokapi/neokapi/releases/download/bowrain-v1.5.0-rc1/kapi-bowrain_1.5.0-rc1_windows_arm64.zip.sigstore.json",
+              "cert_identity": "https://github.com/neokapi/neokapi/.github/workflows/release-bowrain.yml@refs/tags/bowrain-v1.5.0-rc1",
+              "cert_oidc_issuer": "https://token.actions.githubusercontent.com"
+            }
+          }
         }
       }
     },
