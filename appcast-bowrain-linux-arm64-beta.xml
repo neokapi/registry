@@ -3,11 +3,11 @@
   <channel>
     <title>Bowrain</title>
     <item>
-      <title>Bowrain 1.4.0</title>
-      <pubDate>Tue, 01 Dec 2026 21:48:55 +0000</pubDate>
-      <sparkle:shortVersionString>1.4.0</sparkle:shortVersionString>
+      <title>Bowrain 1.5.0-rc1</title>
+      <pubDate>Wed, 02 Dec 2026 23:44:52 +0000</pubDate>
+      <sparkle:shortVersionString>1.5.0-rc1</sparkle:shortVersionString>
       <sparkle:channel>beta</sparkle:channel>
-      <enclosure url="https://github.com/neokapi/neokapi/releases/download/bowrain-v1.4.0/bowrain-1.4.0-linux-arm64.tar.gz" sparkle:os="linux" sparkle:edSignature="SZO3O+1vJwNgR73zBvpIy3M6hhunrQP0U6hK+MQzoRSic0Wrc4BXmbPWZGcKtqdd1rr9wmlv+2pi//F38QxzAg==" length="28188450" type="application/octet-stream"/>
+      <enclosure url="https://github.com/neokapi/neokapi/releases/download/bowrain-v1.5.0-rc1/bowrain-1.5.0-rc1-linux-arm64.tar.gz" sparkle:os="linux" sparkle:edSignature="cGJTwtO61GZe6J2O2I8Aj+4ObCsXVIr4GWdVHt5yOymwhh932XAEKY8LhZG9GgW3/Tl7CUz6U8CBdjjitFGTAg==" length="28193895" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
