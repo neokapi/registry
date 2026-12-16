@@ -1440,6 +1440,33 @@
               "cert_oidc_issuer": "https://token.actions.githubusercontent.com"
             }
           }
+        },
+        "1.5.0-rc8": {
+          "released": "2026-12-16",
+          "channel": "beta",
+          "platforms": {
+            "darwin/arm64": {
+              "url": "https://github.com/neokapi/neokapi/releases/download/v1.5.0-rc8/kapi-cli_1.5.0-rc8_darwin_arm64.tar.gz",
+              "sha256": "5b1201937f707f15801bc874dd94367af7260c539a2e131e145df7cd8170691e",
+              "signature": "https://github.com/neokapi/neokapi/releases/download/v1.5.0-rc8/kapi-cli_1.5.0-rc8_darwin_arm64.tar.gz.sigstore.json",
+              "cert_identity": "https://github.com/neokapi/neokapi/.github/workflows/release.yml@refs/tags/v1.5.0-rc8",
+              "cert_oidc_issuer": "https://token.actions.githubusercontent.com"
+            },
+            "linux/amd64": {
+              "url": "https://github.com/neokapi/neokapi/releases/download/v1.5.0-rc8/kapi-cli_1.5.0-rc8_linux_amd64.tar.gz",
+              "sha256": "5ddfe6b48623982216c8487a1c1dff073dd5cb8a7e68357a340f1d9ab9b5d9d6",
+              "signature": "https://github.com/neokapi/neokapi/releases/download/v1.5.0-rc8/kapi-cli_1.5.0-rc8_linux_amd64.tar.gz.sigstore.json",
+              "cert_identity": "https://github.com/neokapi/neokapi/.github/workflows/release.yml@refs/tags/v1.5.0-rc8",
+              "cert_oidc_issuer": "https://token.actions.githubusercontent.com"
+            },
+            "linux/arm64": {
+              "url": "https://github.com/neokapi/neokapi/releases/download/v1.5.0-rc8/kapi-cli_1.5.0-rc8_linux_arm64.tar.gz",
+              "sha256": "9d7bc3787f83789a0225ff6828b3ff2ea2fb23e570f76b9fe4ac95679e301b61",
+              "signature": "https://github.com/neokapi/neokapi/releases/download/v1.5.0-rc8/kapi-cli_1.5.0-rc8_linux_arm64.tar.gz.sigstore.json",
+              "cert_identity": "https://github.com/neokapi/neokapi/.github/workflows/release.yml@refs/tags/v1.5.0-rc8",
+              "cert_oidc_issuer": "https://token.actions.githubusercontent.com"
+            }
+          }
         }
       }
     }
