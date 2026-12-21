@@ -1279,6 +1279,33 @@
             }
           }
         },
+        "1.5.0-rc10": {
+          "released": "2026-12-21",
+          "channel": "beta",
+          "platforms": {
+            "darwin/arm64": {
+              "url": "https://github.com/neokapi/neokapi/releases/download/v1.5.0-rc10/kapi-cli_1.5.0-rc10_darwin_arm64.tar.gz",
+              "sha256": "ba1c8cb5eb1adffdc9ce4b08fdee2931dab7939479f71e0c5f3aae9644da07e0",
+              "signature": "https://github.com/neokapi/neokapi/releases/download/v1.5.0-rc10/kapi-cli_1.5.0-rc10_darwin_arm64.tar.gz.sigstore.json",
+              "cert_identity": "https://github.com/neokapi/neokapi/.github/workflows/release.yml@refs/tags/v1.5.0-rc10",
+              "cert_oidc_issuer": "https://token.actions.githubusercontent.com"
+            },
+            "linux/amd64": {
+              "url": "https://github.com/neokapi/neokapi/releases/download/v1.5.0-rc10/kapi-cli_1.5.0-rc10_linux_amd64.tar.gz",
+              "sha256": "145fc4dcb21b063ea3cc7b93b75cb1688028ca090722db81588af3c812ec5c09",
+              "signature": "https://github.com/neokapi/neokapi/releases/download/v1.5.0-rc10/kapi-cli_1.5.0-rc10_linux_amd64.tar.gz.sigstore.json",
+              "cert_identity": "https://github.com/neokapi/neokapi/.github/workflows/release.yml@refs/tags/v1.5.0-rc10",
+              "cert_oidc_issuer": "https://token.actions.githubusercontent.com"
+            },
+            "linux/arm64": {
+              "url": "https://github.com/neokapi/neokapi/releases/download/v1.5.0-rc10/kapi-cli_1.5.0-rc10_linux_arm64.tar.gz",
+              "sha256": "3933ba8e72a49f2f5b4f8772b9ca457a10541ce85b8600d7b2d7ab343ab344b8",
+              "signature": "https://github.com/neokapi/neokapi/releases/download/v1.5.0-rc10/kapi-cli_1.5.0-rc10_linux_arm64.tar.gz.sigstore.json",
+              "cert_identity": "https://github.com/neokapi/neokapi/.github/workflows/release.yml@refs/tags/v1.5.0-rc10",
+              "cert_oidc_issuer": "https://token.actions.githubusercontent.com"
+            }
+          }
+        },
         "1.5.0-rc2": {
           "released": "2026-12-03",
           "channel": "beta",
