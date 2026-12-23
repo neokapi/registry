@@ -8,7 +8,7 @@
       "plugin_type": "bundle",
       "install_type": "bridge",
       "platform": "",
-      "checksum": "729177b8f23b2271418b8d2a93b7d70081ac86792d27f3f5af02ce189ae3f2aa",
+      "checksum": "9d10dbc37a0f2309a10b354ca545b0b464a71297f6d02feebaaa3c86f01df0d1",
       "download_url": "https://github.com/neokapi/okapi-bridge/releases/download/snapshot/okapi-bridge-snapshot-okapi1.49.0-SNAPSHOT.tar.gz",
       "min_host_version": "0.1.0",
       "capabilities": [
