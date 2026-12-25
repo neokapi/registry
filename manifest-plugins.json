@@ -3,7 +3,7 @@
   "comment": "Manifest-driven plugins (issue neokapi/neokapi#438). The legacy plugins.json next to this file describes gRPC bridge plugins (Okapi); they are migrated to this schema in phases 8-9.",
   "plugins": {
     "asr": {
-      "description": "Speech recognition (ASR) for kapi — transcribe audio/video to timing-anchored text via a bundled whisper.cpp (MIT)",
+      "description": "Turn speech in audio and video into text with times, on your own machine. The model that comes with it is for English.",
       "homepage": "https://github.com/neokapi/neokapi/tree/main/plugins/asr",
       "author": "Neokapi \u003chello@neokapi.dev\u003e",
       "license": "Apache-2.0",
@@ -97,7 +97,7 @@
       }
     },
     "av": {
-      "description": "Video demux dependency for kapi — bundles LGPL ffmpeg/ffprobe so the in-process video reader can extract audio (→ asr) and sampled frames (→ vision OCR)",
+      "description": "Read video files. Use it with asr for speech and vision for text in the picture.",
       "homepage": "https://github.com/neokapi/neokapi/tree/main/plugins/av",
       "author": "Neokapi \u003chello@neokapi.dev\u003e",
       "license": "Apache-2.0",
@@ -150,7 +150,7 @@
       }
     },
     "bowrain": {
-      "description": "Sync .kapi projects with Bowrain Server",
+      "description": "Connect a project to Bowrain, to share its content and context with your team.",
       "homepage": "https://bowrain.cloud",
       "author": "Neokapi \u003chello@neokapi.dev\u003e",
       "license": "Apache-2.0",
@@ -789,7 +789,7 @@
       }
     },
     "check": {
-      "description": "ML voice/style-similarity and register checks via a small multilingual sentence-embedding model",
+      "description": "Check whether a text sounds like your own writing and keeps the right level of formality.",
       "homepage": "https://github.com/neokapi/neokapi/tree/main/plugins/check",
       "author": "Neokapi \u003chello@neokapi.dev\u003e",
       "license": "Apache-2.0",
@@ -980,10 +980,17 @@
             }
           }
         }
+      },
+      "deprecated": {
+        "retired": true,
+        "since": "1.2.0",
+        "because": "kapi now runs local models with Ollama",
+        "message": "Run `kapi models ollama install`, then `kapi translate --provider ollama`.",
+        "info_url": "https://neokapi.github.io/kapi/recipes/choose-a-translation-provider"
       }
     },
     "okapi-bridge": {
-      "description": "Okapi Framework filters (57+ formats) — IDML, HTML, XLIFF, PO, YAML, OpenXML, Markdown, …",
+      "description": "Read and write more file formats, such as InDesign (IDML), with the filters of the Okapi Framework.",
       "homepage": "https://github.com/neokapi/okapi-bridge",
       "author": "Neokapi \u003chello@neokapi.dev\u003e",
       "license": "Apache-2.0",
@@ -1457,7 +1464,7 @@
       }
     },
     "pdfium": {
-      "description": "Read PDFs with correct text (incl. CID/Type0/CJK) and per-segment geometry via Google's PDFium",
+      "description": "Read the text of PDF files, also in Chinese, Japanese and Korean, and where it stands on the page.",
       "homepage": "https://github.com/neokapi/neokapi/tree/main/plugins/pdfium",
       "author": "Neokapi \u003chello@neokapi.dev\u003e",
       "license": "Apache-2.0",
@@ -1639,7 +1646,7 @@
       }
     },
     "sat": {
-      "description": "Segment text into sentences with the SaT (Segment any Text) ML model",
+      "description": "Split text into sentences in many languages, also where punctuation is missing.",
       "homepage": "https://github.com/neokapi/neokapi/tree/main/plugins/sat",
       "author": "Neokapi \u003chello@neokapi.dev\u003e",
       "license": "Apache-2.0",
@@ -1774,7 +1781,7 @@
       }
     },
     "sourcecode": {
-      "description": "Read the prose out of source files with tree-sitter grammars",
+      "description": "Check the text in source code, such as comments and package descriptions.",
       "homepage": "https://github.com/neokapi/neokapi/tree/main/plugins/sourcecode",
       "author": "Neokapi \u003chello@neokapi.dev\u003e",
       "license": "Apache-2.0",
@@ -1855,7 +1862,7 @@
       }
     },
     "vision": {
-      "description": "Document vision for kapi — OCR now; ML layout and table structure in later phases (PP-OCRv5 ONNX models)",
+      "description": "Read the text in images and scanned pages, on your own machine.",
       "homepage": "https://github.com/neokapi/neokapi/tree/main/plugins/vision",
       "author": "Neokapi \u003chello@neokapi.dev\u003e",
       "license": "Apache-2.0",
