@@ -49,6 +49,9 @@ type pluginEntry struct {
 	Group       string                  `json:"group,omitempty"`
 	Channels    []string                `json:"channels,omitempty"`
 	Versions    map[string]versionEntry `json:"versions"`
+	// Deprecated marks a retired plugin. A person writes it, and the tool keeps
+	// it as it stands.
+	Deprecated json.RawMessage `json:"deprecated,omitempty"`
 }
 
 type registryFile struct {
