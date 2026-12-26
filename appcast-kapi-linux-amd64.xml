@@ -3,10 +3,10 @@
   <channel>
     <title>Kapi</title>
     <item>
-      <title>Kapi 1.4.0</title>
-      <pubDate>Tue, 01 Dec 2026 21:55:20 +0000</pubDate>
-      <sparkle:shortVersionString>1.4.0</sparkle:shortVersionString>
-      <enclosure url="https://github.com/neokapi/neokapi/releases/download/v1.4.0/kapi-1.4.0-linux-amd64.tar.gz" sparkle:os="linux" sparkle:edSignature="0y/YFyBADgLw2u/lSyjXvmTW0ZQcmi8LzrKzcIBo09hjY+fJ9y9ZhMObOktFBY8+V0AUIubmsY/FNJb1y6ZcAw==" length="36605024" type="application/octet-stream"/>
+      <title>Kapi 1.5.0</title>
+      <pubDate>Sat, 26 Dec 2026 00:35:38 +0000</pubDate>
+      <sparkle:shortVersionString>1.5.0</sparkle:shortVersionString>
+      <enclosure url="https://github.com/neokapi/neokapi/releases/download/v1.5.0/kapi-1.5.0-linux-amd64.tar.gz" sparkle:os="linux" sparkle:edSignature="08d94PcmhwZ2851+VRUQnd3GM1RGew5q7DTBk3i8LgK7e+xlHX7DmXu+1EbC76VhLH5szGDkR4Iia3WL4xCrCw==" length="37569277" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
