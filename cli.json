@@ -1629,6 +1629,32 @@
             }
           }
         },
+        "1.5.1": {
+          "released": "2026-12-27",
+          "platforms": {
+            "darwin/arm64": {
+              "url": "https://github.com/neokapi/neokapi/releases/download/v1.5.1/kapi-cli_1.5.1_darwin_arm64.tar.gz",
+              "sha256": "c15ecb29dece27012e146800c74940980ed433fc2f13491436d146853861b263",
+              "signature": "https://github.com/neokapi/neokapi/releases/download/v1.5.1/kapi-cli_1.5.1_darwin_arm64.tar.gz.sigstore.json",
+              "cert_identity": "https://github.com/neokapi/neokapi/.github/workflows/release.yml@refs/tags/v1.5.1",
+              "cert_oidc_issuer": "https://token.actions.githubusercontent.com"
+            },
+            "linux/amd64": {
+              "url": "https://github.com/neokapi/neokapi/releases/download/v1.5.1/kapi-cli_1.5.1_linux_amd64.tar.gz",
+              "sha256": "c61f264e9da74b3e4ac5b17967573527ca305f0adf6313a2cdd178401f666d7e",
+              "signature": "https://github.com/neokapi/neokapi/releases/download/v1.5.1/kapi-cli_1.5.1_linux_amd64.tar.gz.sigstore.json",
+              "cert_identity": "https://github.com/neokapi/neokapi/.github/workflows/release.yml@refs/tags/v1.5.1",
+              "cert_oidc_issuer": "https://token.actions.githubusercontent.com"
+            },
+            "linux/arm64": {
+              "url": "https://github.com/neokapi/neokapi/releases/download/v1.5.1/kapi-cli_1.5.1_linux_arm64.tar.gz",
+              "sha256": "4c07f997a841f19823bd228a45c099a81f358330e333a202bee80e3b3ef84439",
+              "signature": "https://github.com/neokapi/neokapi/releases/download/v1.5.1/kapi-cli_1.5.1_linux_arm64.tar.gz.sigstore.json",
+              "cert_identity": "https://github.com/neokapi/neokapi/.github/workflows/release.yml@refs/tags/v1.5.1",
+              "cert_oidc_issuer": "https://token.actions.githubusercontent.com"
+            }
+          }
+        },
         "1.5.1-rc1": {
           "released": "2026-12-27",
           "channel": "beta",
