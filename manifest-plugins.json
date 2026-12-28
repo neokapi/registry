@@ -1034,6 +1034,40 @@
               "cert_oidc_issuer": "https://token.actions.githubusercontent.com"
             }
           }
+        },
+        "0.2.0": {
+          "released": "2026-12-28",
+          "channel": "stable",
+          "platforms": {
+            "darwin/arm64": {
+              "url": "https://github.com/neokapi/neokapi/releases/download/check-v0.2.0/kapi-check_0.2.0_darwin_arm64.tar.gz",
+              "sha256": "5f6a4ea72c426c5197a2d2fd2230252db917730c2ca09cbca492783b09a35caa",
+              "signature": "https://github.com/neokapi/neokapi/releases/download/check-v0.2.0/kapi-check_0.2.0_darwin_arm64.tar.gz.sigstore.json",
+              "cert_identity": "https://github.com/neokapi/neokapi/.github/workflows/release-check.yml@refs/tags/check-v0.2.0",
+              "cert_oidc_issuer": "https://token.actions.githubusercontent.com"
+            },
+            "linux/amd64": {
+              "url": "https://github.com/neokapi/neokapi/releases/download/check-v0.2.0/kapi-check_0.2.0_linux_amd64.tar.gz",
+              "sha256": "ba3819c4f70a3f2df4a121eaaffeeebdc10db84bdeb8032d7f79f8218eed7f27",
+              "signature": "https://github.com/neokapi/neokapi/releases/download/check-v0.2.0/kapi-check_0.2.0_linux_amd64.tar.gz.sigstore.json",
+              "cert_identity": "https://github.com/neokapi/neokapi/.github/workflows/release-check.yml@refs/tags/check-v0.2.0",
+              "cert_oidc_issuer": "https://token.actions.githubusercontent.com"
+            },
+            "linux/arm64": {
+              "url": "https://github.com/neokapi/neokapi/releases/download/check-v0.2.0/kapi-check_0.2.0_linux_arm64.tar.gz",
+              "sha256": "2efb3ac6b175a0133041dd236d3be61cb2eda80b0a78119ea337fb8ee57b1291",
+              "signature": "https://github.com/neokapi/neokapi/releases/download/check-v0.2.0/kapi-check_0.2.0_linux_arm64.tar.gz.sigstore.json",
+              "cert_identity": "https://github.com/neokapi/neokapi/.github/workflows/release-check.yml@refs/tags/check-v0.2.0",
+              "cert_oidc_issuer": "https://token.actions.githubusercontent.com"
+            },
+            "windows/amd64": {
+              "url": "https://github.com/neokapi/neokapi/releases/download/check-v0.2.0/kapi-check_0.2.0_windows_amd64.tar.gz",
+              "sha256": "cceabc90e2dffe91ef4b9a90ffd17be192569e8b80c07be5bf13862b8d1b0767",
+              "signature": "https://github.com/neokapi/neokapi/releases/download/check-v0.2.0/kapi-check_0.2.0_windows_amd64.tar.gz.sigstore.json",
+              "cert_identity": "https://github.com/neokapi/neokapi/.github/workflows/release-check.yml@refs/tags/check-v0.2.0",
+              "cert_oidc_issuer": "https://token.actions.githubusercontent.com"
+            }
+          }
         }
       }
     },
